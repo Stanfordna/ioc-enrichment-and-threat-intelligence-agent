@@ -14,7 +14,7 @@ cp .env.example .env
 bash scripts/start-server.sh
 ```
 
-Set `THREATFOX_AUTH_KEY` in `.env` using your own abuse.ch key to enable live lookup. Open http://127.0.0.1:8767 and click **Load sample CSV** for synthetic inputs. They are useful for validation and no-match examples. **Look up indicators** sends supported indicator values to the appropriate external feed.
+Set `THREATFOX_AUTH_KEY` in `.env` using your own abuse.ch key to enable live lookup. Open http://127.0.0.1:8767 and click **Load sample CSV** for synthetic inputs and three public-feed examples verified when added. Live records may age out. Treat sample values as data and use the feed record links to inspect evidence. **Look up indicators** sends supported indicator values to the appropriate external feed.
 
 Use **Ask** for a lookup described in plain English, a summary of the pasted batch, or a seven-day malware-family ranking. That ranking counts IOC records first seen in the period. It does not measure attacks or infections.
 

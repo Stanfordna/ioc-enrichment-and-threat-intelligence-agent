@@ -8,7 +8,7 @@ A FastAPI prototype that validates individual indicators or CSV batches, then lo
 
 1. Click **Load sample CSV**, then **Validate indicators** to see how the input was parsed.
 2. Click **Look up indicators** for batch totals. Expand a row for the reason and any matching feed records.
-3. Click **Seven-day ranking**, then **Ask**. The ranking counts ThreatFox IOC records first seen in the last seven days. Live feed results can change.
+3. Expand **Example questions**, click **What malware families were most active in the last 7 days?**, then click **Ask**. The ranking counts ThreatFox IOC records first seen in the last seven days. Live feed results can change.
 
 ## Where the code runs
 

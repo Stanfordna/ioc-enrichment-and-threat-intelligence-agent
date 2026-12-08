@@ -176,7 +176,7 @@ form.addEventListener("submit", async (event) => {
 
 for (const button of form.querySelectorAll("[data-question]")) {
   button.addEventListener("click", () => {
-    questionInput.value = button.dataset.question;
+    questionInput.value = button.textContent.trim();
     questionInput.focus();
   });
 }

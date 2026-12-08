@@ -1,0 +1,6 @@
+indicator,type
+192.0.2.14,ip
+198.51.100.22,ip
+signin.example,domain
+https://portal.example/reset,url
+00000000000000000000000000000000,hash

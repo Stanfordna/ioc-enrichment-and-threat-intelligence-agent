@@ -50,6 +50,14 @@
         <label for="question">Ask a question</label>
         <input id="question" maxlength="2000" placeholder="What malware families were most active in the last 7 days?">
         <button type="submit" value="question" formnovalidate>Ask</button>
+        <div aria-label="Sample questions">
+          <button type="button" data-question="What is 8.8.8.8 associated with?">IP lookup</button>
+          <button type="button" data-question="Is example.com a known threat?">Domain lookup</button>
+          <button type="button" data-question="Check the URL https://example.com/">URL lookup</button>
+          <button type="button" data-question="Look up the hash 00000000000000000000000000000000. Is it malware?">Hash lookup</button>
+          <button type="button" data-question="Summarize this batch.">Batch summary</button>
+          <button type="button" data-question="What malware families were most active in the last 7 days?">Seven-day ranking</button>
+        </div>
       </div>
     </form>
     <p id="service">Validation runs locally. Lookups send IPs and domains to ThreatFox, URLs to URLhaus, and hashes to MalwareBazaar.</p>

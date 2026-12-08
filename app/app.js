@@ -173,3 +173,10 @@ form.addEventListener("submit", async (event) => {
     buttons.forEach((button) => { button.disabled = false; });
   }
 });
+
+for (const button of form.querySelectorAll("[data-question]")) {
+  button.addEventListener("click", () => {
+    questionInput.value = button.dataset.question;
+    questionInput.focus();
+  });
+}

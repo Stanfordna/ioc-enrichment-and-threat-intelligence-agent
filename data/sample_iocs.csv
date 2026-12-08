@@ -4,3 +4,6 @@ indicator,type
 signin.example,domain
 https://portal.example/reset,url
 00000000000000000000000000000000,hash
+156.229.60.212,ip
+https://edge.kpe-engine.com/p/premiere.ps1,url
+b6db3453840b57f46eb62771add10c66ec94650010897ddbbb6a852ad1463415,hash
